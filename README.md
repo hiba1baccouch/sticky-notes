@@ -192,7 +192,7 @@ Import previously exported notes:
 
 ## 📝 License
 
-MIT License - feel free to use this project for personal or commercial purposes.
+Feel free to use this project for personal or commercial purposes.
 
 ---
 
