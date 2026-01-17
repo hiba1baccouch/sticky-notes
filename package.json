@@ -1,0 +1,37 @@
+{
+  "name": "sticky-notes-app",
+  "version": "1.0.0",
+  "description": "A highly customizable sticky notes application for Desktop (Electron) and Chrome Extension",
+  "private": true,
+  "workspaces": [
+    "packages/shared",
+    "packages/desktop",
+    "packages/extension"
+  ],
+  "scripts": {
+    "setup": "npm install && npm run build:shared",
+    "build:shared": "npm run build -w packages/shared",
+    "dev:desktop": "npm run dev -w packages/desktop",
+    "build:desktop": "npm run build -w packages/desktop",
+    "dev:extension": "npm run dev -w packages/extension",
+    "build:extension": "npm run build -w packages/extension",
+    "build:all": "npm run build:shared && npm run build:desktop && npm run build:extension",
+    "test": "npm run test --workspaces --if-present",
+    "postinstall": "echo Dependencies installed successfully!"
+  },
+  "keywords": [
+    "sticky-notes",
+    "electron",
+    "chrome-extension",
+    "react",
+    "tailwindcss"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
